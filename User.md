@@ -1,13 +1,12 @@
 * id: ```Number```
 * pseudo: ```String```
-* firstname: ```String```
-* lastname: ```String```
-* city: ```String```
-* citySchool: ```String```
+* firstName: ```String```
+* lastName: ```String```
+* schoolName: ```String```
 * email: ```String```
 * password: ```String```
-* profilpicture: ```String```
+* profilPicture: ```String```
 * createdAt: ```Date```
-* lastLoggin:```Date```
-* userRole: ```String```
-* userIsActive: ```Boolean```
+* lastLogin:```Date```
+* role: ```String```
+* isActive: ```Boolean```
