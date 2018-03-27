@@ -2,8 +2,7 @@
 * title: `String`
 * eventPicture: `String`
 * description: `String`
-* location:`String`
-* address:`Object`
+* location:`Location`
 * createdBy: `User.id`
 * attendees: `Array` of `User.id`
 * createdAt: `Date`
