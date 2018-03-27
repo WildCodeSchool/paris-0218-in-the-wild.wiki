@@ -1,3 +1,5 @@
+* ID: ```number```
+* pseudo: ```String```
 * firstname: ```String```
 * lastname: ```String```
 * city: ```String```
