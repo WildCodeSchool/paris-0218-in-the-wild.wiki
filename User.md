@@ -5,5 +5,7 @@
 * email: ```String```
 * password: ```String```
 * profilpicture: ```String```
-* createdAt: ```String```
-* lastLoggin:```String```
+* createdAt: ```Date```
+* lastLoggin:```Date```
+* userRole: ```String```
+* userStatus: ```Boolean```
