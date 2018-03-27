@@ -1,3 +1,3 @@
-*nameOfThePlace: `String`
-*lat: `Number`
-*lng: `Number`
+* nameOfThePlace: `String`
+* lat: `Number`
+* lng: `Number`
