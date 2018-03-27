@@ -8,4 +8,4 @@
 * createdAt: ```Date```
 * lastLoggin:```Date```
 * userRole: ```String```
-* userStatus: ```Boolean```
+* userIsActive: ```Boolean```
