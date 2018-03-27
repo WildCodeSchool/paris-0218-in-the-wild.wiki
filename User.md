@@ -1,4 +1,4 @@
-* id: ```number```
+* id: ```Number```
 * pseudo: ```String```
 * firstname: ```String```
 * lastname: ```String```
