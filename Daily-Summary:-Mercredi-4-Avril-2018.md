@@ -8,7 +8,7 @@
 * Faire la quête scrum manquante avec les post-its
 
 **Summary of the day:**
-* Set up du client terminé, correction de Travis de la branch *Basic-client-server* terminé. Pull request soumise pour la branch *dev*. Il manque un review d'approval avant de le soumettre au client "Clément" sur la branche *Master*
+* Set up du client terminé, correction de Travis de la branch *Basic-client-server* terminé. Pull request soumise pour la branch *dev*. Branche *dev* soumise au client "Clément" sur la branche *Master*. Cette soumission a passé les tests travis. En attente de commentaire de Clément. 
 
 * Chris a du partir à 15h30 pour cause de transport.
 * Quête Scrum entamée à 15h30 par Charlotte, Sammuel et Benoit
