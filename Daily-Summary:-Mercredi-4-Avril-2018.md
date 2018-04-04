@@ -11,6 +11,6 @@
 * Set up du client terminé, correction de Travis de la branch *Basic-client-server* terminé. Pull request soumise pour la branch *dev*. Il manque un review d'approval avant de le soumettre au client "Clément" sur la branche *Master*
 
 * Chris a du partir à 15h30 pour cause de transport.
-* Quête Scrum entamé à 15h30 par Charlotte, Sammuel et Benoit
+* Quête Scrum entamée à 15h30 par Charlotte, Sammuel et Benoit
 
  
