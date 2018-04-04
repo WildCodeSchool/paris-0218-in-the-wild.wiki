@@ -1,1 +1,1 @@
-Daily's Summarys
+**Daily Summaries**
